@@ -1,0 +1,19 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#gridContainer {
+    display: flex;
+    flex-wrap: wrap;
+    width: 640px;
+    height: 640px;  
+}
+
+.square {
+    border: 1px solid black;
+    box-sizing: border-box;
+}
